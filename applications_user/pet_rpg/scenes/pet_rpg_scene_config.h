@@ -1,0 +1,6 @@
+ADD_SCENE(pet_rpg, menu, Menu)
+ADD_SCENE(pet_rpg, stats, Stats)
+ADD_SCENE(pet_rpg, inventory, Inventory)
+ADD_SCENE(pet_rpg, equipment, Equipment)
+ADD_SCENE(pet_rpg, scan, Scan)
+ADD_SCENE(pet_rpg, item_detail, ItemDetail)

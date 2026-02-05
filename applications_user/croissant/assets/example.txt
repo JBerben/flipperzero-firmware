@@ -1,0 +1,6 @@
+Filetype: Croissant Pattern
+Version: 1
+BPM: 120
+---
+# Simple C major arpeggio with variation
+[c4 e4 g4]*2 [d4 f4 a4]*2 [e4 g4 b4] c5
